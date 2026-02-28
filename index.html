@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Dasari Rama Krishna, Data Engineer on Google Cloud Platform.">
+    <title>Dasari Rama Krishna | Data Engineer on GCP</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="bg-orb orb-a" aria-hidden="true"></div>
+    <div class="bg-orb orb-b" aria-hidden="true"></div>
+    <div class="bg-orb orb-c" aria-hidden="true"></div>
+
+    <header class="topbar">
+        <a class="brand" href="#home">DASARI RAMA KRISHNA</a>
+
+        <nav class="desktop-nav" aria-label="Primary navigation">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="topbar-actions">
+            <button id="themeToggle" class="theme-toggle" aria-label="Toggle light and dark theme">
+                <svg class="icon icon-moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M21 12.8A9 9 0 1 1 11.2 3a7.3 7.3 0 0 0 9.8 9.8Z"/>
+                </svg>
+                <svg class="icon icon-sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 18a6 6 0 1 1 0-12 6 6 0 0 1 0 12Zm0-16 1.6 2.7L12 6l-1.6-1.3L12 2Zm0 16 1.6 1.3L12 22l-1.6-2.7L12 18ZM2 12l2.7-1.6L6 12l-1.3 1.6L2 12Zm16 0 1.3-1.6L22 12l-2.7 1.6L18 12ZM4.9 4.9l2.9.5-.5 2.9-2.9-.5.5-2.9Zm11.7 11.7 2.9.5-.5 2.9-2.9-.5.5-2.9ZM16.6 4.9l.5 2.9-2.9.5-.5-2.9 2.9-.5ZM4.9 16.6l2.9.5-.5 2.9-2.9-.5.5-2.9Z"/>
+                </svg>
+            </button>
+
+            <button id="menuToggle" class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <nav id="mobileNav" class="mobile-nav" aria-label="Mobile navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <aside class="section-dots" aria-label="Section progress">
+        <a class="dot" href="#home" data-label="Home"></a>
+        <a class="dot" href="#about" data-label="About"></a>
+        <a class="dot" href="#education" data-label="Education"></a>
+        <a class="dot" href="#skills" data-label="Skills"></a>
+        <a class="dot" href="#projects" data-label="Projects"></a>
+        <a class="dot" href="#contact" data-label="Contact"></a>
+    </aside>
+
+    <main id="snapContainer" class="snap-container">
+        <section id="home" class="snap-section active">
+            <div class="section-shell hero-shell">
+                <div class="hero-grid">
+                    <div class="hero-copy">
+                        <p class="eyebrow">Data Engineering | Google Cloud Platform</p>
+                        <h1>Dasari Rama Krishna</h1>
+                        <h2>Data Engineer on GCP</h2>
+                        <p class="lead">I architect cloud-scale data systems that keep pipelines stable, warehouses clean, and analytics fast. I work with event streams, batch processing, modeling, and governance so data products stay reliable in production.</p>
+                        <div class="hero-actions">
+                            <a class="btn btn-primary" href="#projects">Explore Projects</a>
+                            <a class="btn btn-secondary" href="#contact">Hire / Contact</a>
+                        </div>
+                        <div class="hero-chips">
+                            <span>BigQuery</span>
+                            <span>Dataflow</span>
+                            <span>Pub/Sub</span>
+                            <span>Cloud Composer</span>
+                            <span>Python + SQL</span>
+                        </div>
+                    </div>
+
+                    <div class="hero-visual">
+                        <div class="portrait glow-card floaty">
+                            <img src="Assets/Photo1.jpg" alt="Dasari Rama Krishna">
+                        </div>
+                        <div class="hero-cards">
+                            <article class="glow-card metric-card">
+                                <h3>Pipeline Reliability</h3>
+                                <p>Observability-first workflows with retries, alerts, and quality gates.</p>
+                            </article>
+                            <article class="glow-card metric-card">
+                                <h3>Cost-Aware Data Design</h3>
+                                <p>Partitioning, clustering, and query tuning to optimize cloud spend.</p>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="snap-section">
+            <div class="section-shell">
+                <div class="section-head">
+                    <p class="eyebrow">Profile</p>
+                    <h2>About Me</h2>
+                </div>
+                <div class="about-grid">
+                    <article class="glow-card text-card">
+                        <h3>What I Build</h3>
+                        <p>I build scalable ETL and ELT systems that move raw data into well-modeled layers for analytics, reporting, and machine learning use cases.</p>
+                        <ul>
+                            <li>End-to-end ingestion from APIs, databases, and event streams</li>
+                            <li>Data transformation frameworks with clear lineage and ownership</li>
+                            <li>Warehouse schemas for high-performance analytical queries</li>
+                        </ul>
+                    </article>
+                    <article class="glow-card text-card">
+                        <h3>How I Operate</h3>
+                        <p>I focus on production quality and consistency. Every build should be monitored, testable, documented, and simple to maintain over time.</p>
+                        <ul>
+                            <li>Automation-first orchestration with Airflow style scheduling</li>
+                            <li>Validation and anomaly checks at critical pipeline checkpoints</li>
+                            <li>Operational transparency through logs and metric dashboards</li>
+                        </ul>
+                    </article>
+                    <article class="glow-card text-card">
+                        <h3>Engineering Intent</h3>
+                        <p>My goal is not only to ship pipelines, but to create dependable data products that teams can trust for business decisions.</p>
+                        <ul>
+                            <li>Security-aware data handling and access patterns</li>
+                            <li>Reusable components and parameterized job templates</li>
+                            <li>Clear handoff documentation for collaborative teams</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="education" class="snap-section">
+            <div class="section-shell">
+                <div class="section-head">
+                    <p class="eyebrow">Academic Journey</p>
+                    <h2>Education</h2>
+                    <p class="section-note">Share your exact institute names, years, and scores. I will patch these cards with your real details.</p>
+                </div>
+
+                <div class="edu-grid">
+                    <article class="glow-card edu-card">
+                        <h3>Graduation</h3>
+                        <ul>
+                            <li><strong>Degree:</strong> Bachelor Degree (Computer Science and Engineering)</li>
+                            <li><strong>Institution:</strong> Chalapathi Institute of Engineering and Technology</li>
+                            <li><strong>Duration:</strong> 2021 to 2025</li>
+                            <li><strong>Score:</strong> 7.5 CGPA</li>
+                        </ul>
+                    </article>
+
+                    <article class="glow-card edu-card">
+                        <h3>Intermediate</h3>
+                        <ul>
+                            <li><strong>Board:</strong> Board of Intermediate Education, Andhra Pradesh</li>
+                            <li><strong>Institution:</strong> Santhiniketan Junior College</li>
+                            <li><strong>Duration:</strong> 2019 to 2021</li>
+                            <li><strong>Score:</strong> 84.9%</li>
+                        </ul>
+                    </article>
+
+                    <article class="glow-card edu-card">
+                        <h3>10th Standard</h3>
+                        <ul>
+                            <li><strong>Board:</strong> Board of Secondary Education, Andhra Pradesh</li>
+                            <li><strong>Institution:</strong> Bhashyam High School</li>
+                            <li><strong>Pass Year:</strong> 2019</li>
+                            <li><strong>Score:</strong> 9.8 GPA</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="snap-section">
+            <div class="section-shell">
+                <div class="section-head">
+                    <p class="eyebrow">Capability</p>
+                    <h2>Skills and Tools</h2>
+                </div>
+                <div class="skills-grid">
+                    <article class="glow-card skill-card">
+                        <h3>Google Cloud Data Stack</h3>
+                        <div class="tags">
+                            <span>BigQuery</span>
+                            <span>Cloud Storage</span>
+                            <span>Pub/Sub</span>
+                            <span>Dataflow</span>
+                            <span>Dataproc</span>
+                            <span>Cloud Composer</span>
+                            <span>Looker Studio</span>
+                        </div>
+                    </article>
+
+                    <article class="glow-card skill-card">
+                        <h3>Data Engineering Core</h3>
+                        <div class="tags">
+                            <span>Python</span>
+                            <span>SQL</span>
+                            <span>PySpark</span>
+                            <span>Apache Airflow</span>
+                            <span>dbt</span>
+                            <span>Shell Scripting</span>
+                            <span>Data Modeling</span>
+                        </div>
+                    </article>
+
+                    <article class="glow-card skill-card">
+                        <h3>Data Quality and Operations</h3>
+                        <div class="tags">
+                            <span>Data Validation</span>
+                            <span>Data Profiling</span>
+                            <span>Monitoring</span>
+                            <span>Logging</span>
+                            <span>Performance Tuning</span>
+                            <span>Cost Optimization</span>
+                            <span>Git</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="snap-section">
+            <div class="section-shell">
+                <div class="section-head">
+                    <p class="eyebrow">Delivery</p>
+                    <h2>Featured Projects</h2>
+                </div>
+
+                <div class="project-grid">
+                    <article class="glow-card project-card">
+                        <h3>Real-Time Event Processing Platform</h3>
+                        <p>Built a low-latency ingestion and transformation flow for user events. The system streams through Pub/Sub, processes with Dataflow, and lands in BigQuery for minute-level reporting.</p>
+                        <div class="tags">
+                            <span>Pub/Sub</span>
+                            <span>Dataflow</span>
+                            <span>BigQuery</span>
+                        </div>
+                    </article>
+
+                    <article class="glow-card project-card">
+                        <h3>Batch Analytics Warehouse Pipeline</h3>
+                        <p>Designed scheduled ETL workflows that merge ERP, CRM, and application logs into clean, business-friendly marts with reliable data quality checks and rerun logic.</p>
+                        <div class="tags">
+                            <span>Cloud Composer</span>
+                            <span>Python</span>
+                            <span>SQL</span>
+                        </div>
+                    </article>
+
+                    <article class="glow-card project-card">
+                        <h3>Data Quality Assurance Framework</h3>
+                        <p>Implemented validation rules across raw and curated layers to detect schema drift, null spikes, and freshness issues before data reaches analytics dashboards.</p>
+                        <div class="tags">
+                            <span>Data Validation</span>
+                            <span>Monitoring</span>
+                            <span>Alerting</span>
+                        </div>
+                    </article>
+
+                    <article class="glow-card project-card">
+                        <h3>Cost-Efficient Query Performance Program</h3>
+                        <p>Introduced partitioning and optimized query patterns in BigQuery, reducing heavy scan workloads and improving dashboard response times for leadership teams.</p>
+                        <div class="tags">
+                            <span>BigQuery</span>
+                            <span>Query Tuning</span>
+                            <span>Data Modeling</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="snap-section">
+            <div class="section-shell">
+                <div class="section-head">
+                    <p class="eyebrow">Connect</p>
+                    <h2>Let us build powerful data products</h2>
+                </div>
+
+                <div class="contact-box glow-card">
+                    <p>I am open to Data Engineer opportunities and data platform collaborations focused on GCP. If you have a role or project in mind, let us connect.</p>
+                    <div class="contact-links">
+                        <a href="mailto:rkdasari19@gmail.com">rkdasari19@gmail.com</a>
+                        <a href="https://www.linkedin.com/in/dasari-rama-krishna-436854280/" target="_blank" rel="noreferrer">LinkedIn</a>
+                        <a href="https://github.com/Ramakrishna698" target="_blank" rel="noreferrer">GitHub</a>
+                    </div>
+                </div>
+
+                <p class="copyright">Copyright <span id="year"></span> Dasari Rama Krishna. All rights reserved.</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
